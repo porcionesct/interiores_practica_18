@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 18. Regulador de luz (dimmer). Simulación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 18. Regulador de luz (dimmer). Simulación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 18 (Regulador / dimmer)</a></li>
+            <li><a href="rubrica_18.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_18.html">Esquema y montaje</a></li>
+            <li class="active"><a href="simulacion_18.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>18.- Regulador de luz: simulación</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Prueba interactiva</h3>
+            <p>Usa el botón <strong>P</strong>: una <strong>pulsación corta</strong> (clic) enciende o apaga; una <strong>pulsación larga</strong> (mantener pulsado) sube o baja la intensidad. Observa cómo el regulador <strong>recorta la onda</strong> de tensión que llega a la lámpara. No sustituye a la prueba en el taller.</p>
+            <div class="simboard">
+                <svg viewBox="0 0 440 200" role="img" aria-label="Lámpara regulada y forma de onda de la tensión">
+                    <circle id="halo" cx="80" cy="90" r="60" fill="#fde047" opacity="0"/>
+                    <circle id="lamp" cx="80" cy="90" r="26" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <text x="80" y="95" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">L</text>
+                    <text x="80" y="160" text-anchor="middle" fill="#e2e8f0" font-size="12" id="nivel">0 %</text>
+                    <rect x="170" y="20" width="250" height="140" rx="6" fill="#1e293b" stroke="#475569"/>
+                    <path d="M180 90 H410" stroke="#475569" stroke-width="1"/>
+                    <path id="sine" d="" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 3"/>
+                    <path id="cut" d="" fill="#fbbf24" fill-opacity="0.35" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="295" y="178" text-anchor="middle" fill="#d1e5ef" font-size="10">Zona rellena: tensión que llega a la lámpara</text>
+                </svg>
+                <div id="simstate" style="font-weight:bold;margin:8px"></div>
+                <div id="simdet" style="font-size:0.9em;margin-bottom:8px;color:#d1e5ef;min-height:1.2em"></div>
+                <button id="bP" style="user-select:none;touch-action:none">P (pulsar / mantener)</button>
+                <p style="font-size:0.85em;color:#d1e5ef">Tensión eficaz aproximada en la lámpara: <strong id="ueff">0 V</strong> · Potencia aproximada (lámpara de 100 W): <strong id="pw">0 W</strong></p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Observaciones en el taller</h3>
+            <ol>
+                <li>Enciende y apaga con pulsación corta desde el regulador y desde P.</li>
+                <li>Regula con pulsación larga y comprueba la inversión del sentido.</li>
+                <li>Apaga y vuelve a encender: comprueba que recupera el nivel memorizado.</li>
+                <li>Mide tensión e intensidad a nivel máximo, medio y mínimo y anota los resultados.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Averías frecuentes</h3>
+            <table>
+                <thead><tr><th>Síntoma</th><th>Causa probable</th></tr></thead>
+                <tbody>
+                    <tr><td>Funciona desde el regulador pero no desde P</td><td>Pulsador sin fase o retorno no conectado a la entrada de pulsador.</td></tr>
+                    <tr><td>No enciende de ninguna forma</td><td>Falta fase (o neutro) en el regulador, salida sin conectar o lámpara fundida.</td></tr>
+                    <tr><td>La lámpara parpadea o no se apaga del todo</td><td>Lámpara LED no regulable o incompatible con el regulador.</td></tr>
+                    <tr><td>Zumbido en la lámpara o el regulador</td><td>Carga incompatible o regulador al límite de potencia.</td></tr>
+                    <tr><td>El regulador se calienta en exceso</td><td>Potencia conectada superior a la admisible o falta de ventilación.</td></tr>
+                    <tr><td>Se enciende sola o cambia de nivel</td><td>Pulsador defectuoso o conductor del pulsador demasiado largo junto a otros circuitos (inducción).</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Guion recomendado para el vídeo</h3>
+            <ol>
+                <li>Presentación del reto y del regulador (bornes y tipo de carga).</li>
+                <li>Canalización y conductores de cada tramo.</li>
+                <li>Cableado del regulador, el pulsador y la lámpara.</li>
+                <li>Verificación con el polímetro sin tensión.</li>
+                <li>Prueba autorizada: pulsación corta y larga, medidas a distintos niveles.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+var on = false, lvl = 60, dir = 1, holdT = null, rampT = null, longP = false;
+function onda(){
+  // ángulo de disparo: nivel 100 % -> casi 0º; nivel bajo -> cerca de 180º
+  var a = Math.PI * (1 - Math.max(lvl, 5) / 100) * 0.95, x0 = 180, w = 230, A = 55, s = '', c = '';
+  for (var i = 0; i <= 230; i += 2) {
+    var t = i / w * 4 * Math.PI, y = 90 - A * Math.sin(t);
+    s += (i ? 'L' : 'M') + (x0 + i) + ' ' + y.toFixed(1) + ' ';
+  }
+  if (on) {
+    for (var k = 0; k < 2; k++) {
+      var t0 = k * Math.PI * 2;
+      [[t0 + a, t0 + Math.PI], [t0 + Math.PI + a, t0 + 2 * Math.PI]].forEach(function(r){
+        var xs = x0 + r[0] / (4 * Math.PI) * w;
+        c += 'M' + xs.toFixed(1) + ' 90 ';
+        for (var t = r[0]; t <= r[1] + 0.001; t += 0.05) c += 'L' + (x0 + t / (4 * Math.PI) * w).toFixed(1) + ' ' + (90 - A * Math.sin(t)).toFixed(1) + ' ';
+        c += 'L' + (x0 + r[1] / (4 * Math.PI) * w).toFixed(1) + ' 90 Z ';
+      });
+    }
+  }
+  document.getElementById('sine').setAttribute('d', s);
+  document.getElementById('cut').setAttribute('d', c);
+  // valor eficaz de una senoide recortada por control de fase
+  var f = on ? Math.sqrt((Math.PI - a + Math.sin(2 * a) / 2) / Math.PI) : 0;
+  return f;
+}
+function draw(){
+  var f = onda(), u = 230 * f;
+  document.getElementById('lamp').setAttribute('fill', on ? 'hsl(50,95%,' + (35 + lvl * 0.35) + '%)' : '#334e68');
+  document.getElementById('halo').setAttribute('opacity', on ? (lvl / 100 * 0.45).toFixed(2) : 0);
+  document.getElementById('nivel').textContent = on ? lvl + ' %' : 'apagada';
+  document.getElementById('ueff').textContent = Math.round(u) + ' V';
+  document.getElementById('pw').textContent = Math.round(100 * f * f) + ' W';
+  document.getElementById('simstate').textContent = on ? 'LÁMPARA ENCENDIDA AL ' + lvl + ' %' : 'LÁMPARA APAGADA';
+  document.getElementById('simdet').textContent = longP ? ('Pulsación larga: ' + (dir > 0 ? 'subiendo' : 'bajando') + ' intensidad.') : (on ? 'Pulsación corta: apaga. Pulsación larga: regula.' : 'Pulsación corta: enciende al último nivel (' + lvl + ' %).');
+}
+var b = document.getElementById('bP');
+function down(e){
+  e.preventDefault(); longP = false;
+  holdT = setTimeout(function(){
+    longP = true; on = true;
+    rampT = setInterval(function(){
+      lvl = Math.min(100, Math.max(5, lvl + dir * 2));
+      draw();
+    }, 60);
+    draw();
+  }, 450);
+}
+function up(){
+  clearTimeout(holdT); clearInterval(rampT);
+  if (longP) { dir = -dir; longP = false; } else if (holdT !== null) { on = !on; }
+  holdT = null; draw();
+}
+b.addEventListener('pointerdown', down);
+b.addEventListener('pointerup', up);
+b.addEventListener('pointerleave', function(){ if (holdT !== null) up(); });
+b.addEventListener('keydown', function(e){ if ((e.key === 'Enter' || e.key === ' ') && holdT === null && !e.repeat) down(e); });
+b.addEventListener('keyup', function(e){ if (e.key === 'Enter' || e.key === ' ') up(); });
+draw();
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
