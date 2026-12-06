@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 18. Regulador de luz (dimmer). Descripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 18. Regulador de luz (dimmer). Descripción</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Práctica 18 (Regulador / dimmer)</a></li>
+            <li><a href="rubrica_18.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_18.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_18.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>18.- Regulación de la intensidad luminosa de una lámpara mediante regulador electrónico (dimmer) y pulsador</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Descripción de la práctica</h3>
+            <p>En un salón se desea <strong>encender, apagar y regular la intensidad</strong> de una lámpara (L) tanto desde el propio regulador como desde un <strong>pulsador</strong> (P) situado en otro punto. Para ello se instala un <strong>regulador de luz electrónico (dimmer)</strong> de pulsador (modelo del plano: Dinuy RE PLA 002, 230 V, hasta 750 W), alojado en la caja de registro junto a la regleta F · N · T.
+Como técnico/a en formación, deberás interpretar el plano, ejecutar la canalización, cablear el regulador, el pulsador y la lámpara, verificar el circuito, realizar las medidas eléctricas y comprobar su funcionamiento.</p>
+
+            <h3 class="section-header">2. Requisitos funcionales</h3>
+            <p><strong>2.1.- Alimentación:</strong> El circuito se alimenta a 230 V / 50 Hz desde la regleta de la caja de registro (F, N, T).</p>
+            <p><strong>2.2.- Regulador:</strong> Se conecta <strong>en serie con la lámpara</strong>: recibe la fase y entrega a la lámpara una tensión regulada. La lámpara se cierra al neutro.</p>
+            <p><strong>2.3.- Pulsador P:</strong> Se conecta entre la <strong>fase</strong> y la <strong>entrada de pulsador</strong> del regulador. Se pueden conectar varios pulsadores en paralelo para regular desde más puntos.</p>
+            <p><strong>2.4.- Funcionamiento:</strong> Una <strong>pulsación corta</strong> enciende o apaga la lámpara (recuperando el último nivel de luz). Una <strong>pulsación larga</strong> aumenta o disminuye la intensidad; al soltar, el nivel queda memorizado. Cada pulsación larga invierte el sentido de la regulación.</p>
+            <p><strong>2.5.- Receptor:</strong> Lámpara <strong>regulable</strong>: incandescente, halógena o LED marcada como «regulable» (dimmable), sin superar la potencia máxima del regulador.</p>
+            <div class="aviso">Consulta la hoja técnica del regulador: la serigrafía de bornes, la forma de conectar el pulsador y el tipo de cargas admitidas dependen del modelo.</div>
+
+            <h3 class="section-header">3. Material suministrado / recursos</h3>
+            <ul>
+                <li>Panel didáctico de montaje.</li>
+                <li>1 caja de registro con regleta (F, N, T) y regulador de luz electrónico de pulsador.</li>
+                <li>1 caja de mecanismo con pulsador (P).</li>
+                <li>1 caja de registro con portalámparas y lámpara regulable (L).</li>
+                <li>Tubo corrugado de 16 mm y grapas.</li>
+                <li>Conductores H07V-K de 1,5 mm² en colores normalizados.</li>
+                <li>Herramientas aisladas, pelacables, polímetro de verdadero valor eficaz (TRMS) si está disponible.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Justificación</h3>
+            <p>Los reguladores de luz son habituales en salones, dormitorios, salas de reuniones y locales comerciales para crear ambientes y ahorrar energía. Esta práctica permite comprender:</p>
+            <ul class="list-indented">
+                <li>El principio de la regulación por <strong>control de fase</strong> (recorte de la onda senoidal) mediante un semiconductor (triac).</li>
+                <li>La conexión de un regulador en serie con la carga y de su entrada de pulsadores.</li>
+                <li>La compatibilidad entre regulador y tipo de lámpara.</li>
+                <li>Las medidas de tensión en una carga regulada y sus limitaciones con polímetros convencionales.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Contexto</h3>
+            <table>
+                <thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Público Objetivo</strong></td><td>1.º CFGM Instalaciones Eléctricas y Automáticas.</td></tr>
+                    <tr><td><strong>Módulo Profesional</strong></td><td>0235. Instalaciones eléctricas interiores.</td></tr>
+                    <tr><td><strong>Duración Estimada</strong></td><td>6–8 horas (teoría + montaje + verificación y medidas).</td></tr>
+                    <tr><td><strong>Espacio y Recursos</strong></td><td>Aula-taller con paneles de montaje, reguladores de luz, lámparas regulables y polímetros.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Resultado de Aprendizaje y Criterios de Evaluación</h3>
+            <p><strong>RA1.</strong> Monta la instalación eléctrica de un local de vivienda, analizando el funcionamiento de sus elementos y aplicando la normativa.</p>
+            <table>
+                <thead><tr><th>Código</th><th>Criterio de Evaluación (CE)</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>CE 1.1</strong></td><td>Realiza las medidas eléctricas del circuito (resistencia, tensión e intensidad).</td></tr>
+                    <tr><td><strong>CE 1.4</strong></td><td>Monta los circuitos y comprueba su correcto funcionamiento.</td></tr>
+                    <tr><td><strong>CE 1.5</strong></td><td>Ejecuta las canalizaciones, cajas de registro y cajas de mecanismos con calidad.</td></tr>
+                    <tr><td><strong>CE 1.9</strong></td><td>Verifica el circuito midiendo la resistencia al accionar los mecanismos (abierto y cerrado).</td></tr>
+                </tbody>
+            </table>
+            <p>Referencia curricular: <a href="https://www.juntadeandalucia.es/boja/2009/164/1" target="_blank" rel="noopener noreferrer">Orden de 7 de julio de 2009 (BOJA) ↗</a>. Adaptar a la programación del departamento y a la normativa vigente.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Metodología y Métodos de Enseñanza</h3>
+            <p><strong>Metodología:</strong> Activa, práctica y competencial, basada en Aprendizaje Basado en Retos: interpretar, montar, verificar y medir.</p>
+            <ul class="list-indented">
+                <li>Demostración guiada del regulador: bornes, pulsación corta y larga, tipos de carga.</li>
+                <li>Trabajo manipulativo (canalización, cableado del regulador, pulsador y lámpara).</li>
+                <li>Simulación interactiva de la regulación y del recorte de la onda.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">8. Actividades de Aprendizaje</h3>
+            <table>
+                <thead><tr><th>Fase</th><th>Actividad</th><th>CE</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Teoría</strong> (60 min)</td><td>Regulador electrónico: triac, control de fase, pulsación corta y larga, cargas regulables. Lectura del esquema eléctrico y de montaje.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Canalización</strong> (60 min)</td><td>Caja de registro, caja del pulsador y caja de la lámpara; tubo corrugado.</td><td>CE 1.5</td></tr>
+                    <tr><td><strong>Cableado y conexión</strong> (90 min)</td><td>Conexión del regulador, el pulsador y la lámpara <strong>sin tensión</strong>.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Verificación</strong> (45 min)</td><td>Circuito del pulsador en reposo y pulsado; continuidad de la lámpara y del conductor de protección.</td><td>CE 1.9</td></tr>
+                    <tr><td><strong>Prueba y medidas</strong> (60 min)</td><td>Revisión del docente, puesta en tensión autorizada, prueba de pulsación corta y larga, medidas de tensión e intensidad a distintos niveles.</td><td>CE 1.1, 1.4</td></tr>
+                    <tr><td><strong>Final</strong> (30 min)</td><td>Registro de medidas y grabación del vídeo del montaje.</td><td>CE 1.1, 1.4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">9. Agrupamientos</h3>
+            <ul class="list-indented">
+                <li><strong>Individual:</strong> Hoja de registro de medidas.</li>
+                <li><strong>Parejas:</strong> Montaje físico (fomenta la cooperación y la revisión mutua).</li>
+                <li><strong>Gran Grupo:</strong> Compatibilidad de lámparas con reguladores y análisis de averías (parpadeo, zumbido).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">10. Atención a la Diversidad e Inclusión</h3>
+            <ul class="list-indented">
+                <li>Uso de <strong>material visual ampliado</strong> y esquemas en colores.</li>
+                <li>Uso de la <strong>simulación interactiva</strong> para el alumnado con dificultades motrices.</li>
+                <li><strong>Andamiaje progresivo</strong>:
+                    <ul>
+                        <li>Nivel Básico: Montaje y prueba de funcionamiento.</li>
+                        <li>Nivel Avanzado: Medir tensión e intensidad a tres niveles de luz y representar P = f(nivel); añadir un segundo pulsador en paralelo.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">11. Evaluación</h3>
+            <h4>Criterios de Evaluación:</h4>
+            <ol>
+                <li>Funcionamiento del circuito (CE 1.4).</li>
+                <li>Calidad de las canalizaciones (CE 1.5).</li>
+                <li>Verificación del circuito con el polímetro (CE 1.9).</li>
+                <li>Medidas eléctricas: resistencia, tensión e intensidad (CE 1.1).</li>
+            </ol>
+            <h4>Instrumentos / Técnicas:</h4>
+            <ul class="list-indented">
+                <li>Rúbrica de desempeño práctico.</li>
+                <li>Lista de cotejo (checklist) para el montaje.</li>
+                <li>Hoja de registro de medidas.</li>
+                <li>Observación directa del trabajo en el taller.</li>
+                <li>Autoevaluación: ¿por qué no puede conectarse cualquier lámpara LED a un regulador? ¿Por qué el polímetro marca valores distintos según su tipo?</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">12. Recursos y Materiales</h3>
+            <ul class="list-indented">
+                <li><strong>Hardware:</strong> Panel didáctico, caja de registro con regleta, regulador de luz de pulsador, pulsador, punto de luz con lámpara regulable, tubo corrugado, conductores H07V-K 1,5 mm², polímetro.</li>
+                <li><strong>Software:</strong> Simulación interactiva de la práctica.</li>
+                <li><strong>Documentación:</strong> Esquema eléctrico y de montaje, hoja técnica del regulador, REBT, ITC-BT-19, ITC-BT-21 e ITC-BT-25.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">13. Seguridad y Normativa</h3>
+            <ul class="list-indented">
+                <li>Montaje, modificaciones y medidas de resistencia <strong>siempre sin tensión</strong>.</li>
+                <li>Aplicación de las <strong>cinco reglas de oro</strong> antes de cualquier manipulación.</li>
+                <li>Prohibido energizar el panel sin la <strong>revisión del docente</strong>.</li>
+                <li>Un regulador <strong>apagado no aísla</strong> la lámpara de la red: para cambiar la lámpara hay que cortar la alimentación.</li>
+                <li>No superar la <strong>potencia máxima</strong> del regulador ni conectar cargas no regulables (riesgo de avería y calentamiento). El regulador se calienta en funcionamiento: respetar su ventilación.</li>
+                <li>No medir resistencias en bornes del regulador: la electrónica puede dar lecturas erróneas o dañarse con el polímetro.</li>
+                <li>Normativa: REBT, ITC-BT-19 (colores), ITC-BT-21 (tubos) e ITC-BT-25 (circuitos de vivienda).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">14. Entregables</h3>
+            <h4>Obligatorio</h4>
+            <ul class="list-indented">
+                <li>Realiza el <strong>vídeo del montaje</strong> en el taller (3–5 min), mostrando el encendido, el apagado y la regulación desde el regulador y desde el pulsador.</li>
+                <li>Entrega la <strong>hoja de registro de medidas</strong>.</li>
+            </ul>
+            <h4>Mejora del circuito (trabajo adicional)</h4>
+            <ol>
+                <li>Añadir un <strong>segundo pulsador</strong> en paralelo y dibujar el esquema resultante.</li>
+                <li>Investigar la diferencia entre reguladores de <strong>corte al inicio</strong> (leading edge) y <strong>corte al final</strong> (trailing edge) de fase y para qué lámparas es adecuado cada uno.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
